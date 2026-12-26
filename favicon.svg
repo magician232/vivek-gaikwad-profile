@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="8" y="4" width="48" height="56" rx="8" fill="#fffdf6" stroke="#0f172a" stroke-width="3"/>
+  <rect x="54" y="10" width="6" height="10" rx="2" fill="#fda4af"/>
+  <rect x="54" y="23" width="6" height="10" rx="2" fill="#5eead4"/>
+  <rect x="54" y="36" width="6" height="10" rx="2" fill="#fcd34d"/>
+  <line x1="18" y1="4" x2="18" y2="60" stroke="#e11d48" stroke-opacity="0.5" stroke-width="1.5"/>
+  <line x1="10" y1="18" x2="54" y2="18" stroke="#3898d6" stroke-opacity="0.3" stroke-width="1.5"/>
+  <line x1="10" y1="30" x2="54" y2="30" stroke="#3898d6" stroke-opacity="0.3" stroke-width="1.5"/>
+  <line x1="10" y1="42" x2="54" y2="42" stroke="#3898d6" stroke-opacity="0.3" stroke-width="1.5"/>
+  <rect x="2" y="12" width="12" height="5" rx="2.5" fill="#64748b"/>
+  <rect x="2" y="29" width="12" height="5" rx="2.5" fill="#64748b"/>
+  <rect x="2" y="46" width="12" height="5" rx="2.5" fill="#64748b"/>
+  <text x="36" y="41" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="21" fill="#0f172a">VG</text>
+</svg>
