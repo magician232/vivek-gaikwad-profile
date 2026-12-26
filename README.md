@@ -1,6 +1,6 @@
 # Vivek Gaikwad — Portfolio Notebook
 
-Personal portfolio website styled as a colorful college-ruled **Spiral Journal**, featuring 6 numbered bookmark divider tabs (`Summary`, `Skills`, `Experience`, `Contributions`, `Education`, `Achievements`), 3D page-turn animations around the spiral spine, and clean expandable tiles populated strictly from Vivek Gaikwad's resume.
+Personal portfolio website styled as a colorful college-ruled **Spiral Journal**, featuring 5 numbered bookmark divider tabs (`Summary`, `Skills`, `Experience`, `Contributions`, `Education & Achievements`), articulated paper-bend page-turn animations around the spiral spine, and clean expandable tiles populated strictly from Vivek Gaikwad's resume.
 
 ## Structure
 - `index.html` — Page shell and metadata

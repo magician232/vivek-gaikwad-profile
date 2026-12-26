@@ -210,17 +210,16 @@ const RESUME = {
 };
 
 const TABS = [
-  { id: 'summary',       num: '01', label: 'Summary',       color: '#fcd34d' },
-  { id: 'skills',        num: '02', label: 'Skills',        color: '#93c5fd' },
-  { id: 'experience',    num: '03', label: 'Experience',    color: '#fda4af' },
-  { id: 'contributions', num: '04', label: 'Contributions', color: '#5eead4' },
-  { id: 'education',     num: '05', label: 'Education',     color: '#c4b5fd' },
-  { id: 'achievements',  num: '06', label: 'Achievements',  color: '#86efac' }
+  { id: 'summary',       num: '01', label: 'Summary',                  color: '#fcd34d' },
+  { id: 'skills',        num: '02', label: 'Skills',                   color: '#93c5fd' },
+  { id: 'experience',    num: '03', label: 'Experience',               color: '#fda4af' },
+  { id: 'contributions', num: '04', label: 'Contributions',            color: '#5eead4' },
+  { id: 'education',     num: '05', label: 'Education & Achievements', color: '#c4b5fd' }
 ];
 
 const VALID_TAB_IDS = new Set(TABS.map(t => t.id));
 const CURL_STRIPS = 16;
-const CURL_DURATION_MS = 920;
+const CURL_DURATION_MS = 1220;
 
 const state = {
   tab: readInitialTab(),
@@ -238,6 +237,7 @@ const state = {
 
 function readInitialTab() {
   const hash = (window.location.hash || '').replace(/^#/, '').trim().toLowerCase();
+  if (hash === 'achievements') return 'education';
   return VALID_TAB_IDS.has(hash) ? hash : 'summary';
 }
 
@@ -547,13 +547,16 @@ function buildAchievementsSectionHtml() {
   `;
 }
 
+function buildEducationAndAchievementsHtml() {
+  return buildEducationSectionHtml() + buildAchievementsSectionHtml();
+}
+
 const SECTION_RENDERERS = {
   summary: buildSummarySectionHtml,
   skills: buildSkillsSectionHtml,
   experience: buildExperienceSectionHtml,
   contributions: buildContributionsSectionHtml,
-  education: buildEducationSectionHtml,
-  achievements: buildAchievementsSectionHtml
+  education: buildEducationAndAchievementsHtml
 };
 
 /* ============================================================================
@@ -773,7 +776,7 @@ function populateActiveLeaf(tabId) {
     delete nextBtn.dataset.targetTab;
   }
 
-  indicator.textContent = `Page ${TABS[idx].num} of 0${TABS.length} · ${TABS[idx].label}`;
+  indicator.textContent = `Page ${TABS[idx].num} of ${String(TABS.length).padStart(2, '0')} · ${TABS[idx].label}`;
 
   bindLeafInteractions();
   updateExpandButtonLabel();
